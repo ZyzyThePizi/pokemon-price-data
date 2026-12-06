@@ -1,0 +1,22 @@
+{
+  "priceGuideEtag": "\"9ab16c2711941ea56804e0f6af1603ce\"",
+  "priceGuideLastModified": "Sat, 05 Dec 2026 20:14:45 GMT",
+  "sourceCreatedAt": "2026-12-05T21:14:39+0100",
+  "lastRunAt": "2026-12-06T12:45:46.617Z",
+  "rowCount": 81299,
+  "shardCount": 1000,
+  "historyFields": [
+    "date",
+    "low",
+    "trend",
+    "avg1",
+    "avg7",
+    "avg30",
+    "lowHolo",
+    "trendHolo",
+    "avg30Holo"
+  ],
+  "singlesEtag": "\"908989491b46937faf8eed21026a988e\"",
+  "nonsinglesEtag": "\"42c60ac8971b924f2c3fa6c4250b17e5\"",
+  "productRowCount": 81301
+}

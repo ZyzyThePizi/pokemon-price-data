@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-05T15:52:41.987Z",
+  "source": "TCGdex (tcgdex.dev, MIT)",
+  "imageBase": "https://assets.tcgdex.net/",
+  "files": {
+    "cards-en": {
+      "file": "cards-en.json",
+      "cards": 21439,
+      "withCardmarketId": 19732,
+      "cardmarketMatched": 6801,
+      "sha1": "91486e3559d518b97ef0b0763a4a4ee8f358cb5f"
+    },
+    "cards-ja": {
+      "file": "cards-ja.json",
+      "cards": 17947,
+      "withCardmarketId": 16857,
+      "cardmarketMatched": 6844,
+      "sha1": "07e9884c338da6af17512eed2b9ddab94bd864e7"
+    },
+    "sets": {
+      "file": "sets.json",
+      "sets": 396,
+      "sha1": "1124a5b6baf96cdcd9bb7cde849646c113559b39"
+    }
+  }
+}
