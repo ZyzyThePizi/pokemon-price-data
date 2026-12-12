@@ -1,0 +1,2494 @@
+{
+ "sets": {
+  "bog": {
+   "url": "https://images.pokemontcg.io/bp/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "tk-ex-latia": {
+   "url": "https://images.pokemontcg.io/tk1a/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "tk-ex-m": {
+   "url": "https://images.pokemontcg.io/tk2b/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "tk-ex-p": {
+   "url": "https://images.pokemontcg.io/tk2a/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "tk-ex-latio": {
+   "url": "https://images.pokemontcg.io/tk1b/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2011bw": {
+   "url": "https://images.pokemontcg.io/mcd11/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2012bw": {
+   "url": "https://images.pokemontcg.io/mcd12/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2014xy": {
+   "url": "https://images.pokemontcg.io/mcd14/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2015xy": {
+   "url": "https://images.pokemontcg.io/mcd15/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2016xy": {
+   "url": "https://images.pokemontcg.io/mcd16/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2017sm": {
+   "url": "https://images.pokemontcg.io/mcd17/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2018sm": {
+   "url": "https://images.pokemontcg.io/mcd18/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "sm3.5": {
+   "url": "https://images.pokemontcg.io/sm35/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "sm7.5": {
+   "url": "https://images.pokemontcg.io/sm75/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2019sm": {
+   "url": "https://images.pokemontcg.io/mcd19/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2021swsh": {
+   "url": "https://images.pokemontcg.io/mcd21/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "swsh4.5sv": {
+   "url": "https://images.pokemontcg.io/swsh45sv/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "swsh9tg": {
+   "url": "https://images.pokemontcg.io/swsh9tg/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "cel25cc": {
+   "url": "https://images.pokemontcg.io/cel25c/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "swsh10tg": {
+   "url": "https://images.pokemontcg.io/swsh10tg/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "2022swsh": {
+   "url": "https://images.pokemontcg.io/mcd22/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "sma": {
+   "url": "https://images.pokemontcg.io/sma/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "swsh11tg": {
+   "url": "https://images.pokemontcg.io/swsh11tg/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "swsh12tg": {
+   "url": "https://images.pokemontcg.io/swsh12tg/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "swsh12.5gg": {
+   "url": "https://images.pokemontcg.io/swsh12pt5gg/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "svp": {
+   "url": "https://images.pokemontcg.io/svp/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "sve": {
+   "url": "https://images.pokemontcg.io/sve/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "sv05": {
+   "url": "https://images.pokemontcg.io/sv5/logo.png",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "PMCG2": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PMCG2.png",
+   "source": "mirror",
+   "from": "https://images.wikidexcdn.net/mwuploads/wikidex/7/7e/latest/20220924221845/Logo_Jungla_Pok%C3%A9mon_%28JTCG%29.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "30th": {
+   "url": "https://den-media.pokellector.com/logos/30th-Celebration.logo.434.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "mee": {
+   "url": "https://den-media.pokellector.com/logos/Mega-Evolution-Energies.logo.436.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "PMCG5": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PMCG5.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-leaders-stadium.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "rc": {
+   "url": "https://den-media.pokellector.com/logos/Radiant-Collection.logo.148.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "mep": {
+   "url": "https://den-media.pokellector.com/logos/Mega-Evolution-Black-Star-Promos.logo.423.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "ja-neo1": {
+   "url": "https://den-media.pokellector.com/logos/Gold-Silver-to-a-New-World.logo.324.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "PMCG6": {
+   "url": "https://den-media.pokellector.com/logos/Challenge-from-the-Darkness.logo.317.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "PMCG1": {
+   "url": "https://den-media.pokellector.com/logos/Expansion-Pack.logo.311.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "VS1": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/VS1.png",
+   "source": "mirror",
+   "from": "https://images.wikidexcdn.net/mwuploads/wikidex/6/62/latest/20220923193401/Logo_Pok%C3%A9mon_VS_%28JTCG%29.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "web1": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/web1.png",
+   "source": "mirror",
+   "from": "https://images.wikidexcdn.net/mwuploads/wikidex/6/6b/latest/20220420182637/Logo_Pok%C3%A9mon_Web_%28JTCG%29.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "E1": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/E1.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-base-expansion-pack.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PMCG3": {
+   "url": "https://den-media.pokellector.com/logos/Mystery-of-the-Fossils.logo.314.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "E3": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/E3.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-wind-from-the-sea.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "E4": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/E4.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-split-earth.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "E5": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/E5.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-mysterious-mountains.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "ADV1": {
+   "url": null,
+   "tried": [],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "ADV2": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/ADV2.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-miracle-of-the-desert.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "ADV3": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/ADV3.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-rulers-of-the-heavens.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "ADV4": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/ADV4.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-magma-vs-aqua-two-ambitions.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "ADV5": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/ADV5.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-undone-seal.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PCG1": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PCG1.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-flight-of-legends.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PCG2": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PCG2.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-clash-of-the-blue-sky.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PCG3": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PCG3.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-team-rocket-s-strikes-back.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PCG4": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PCG4.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-golden-sky-silvery-ocean.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PCG5": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PCG5.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-eidolon-forest.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PCG6": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PCG6.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-holon-research-tower.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PCG7": {
+   "url": null,
+   "tried": [],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "PCG8": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PCG8.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-miracle-crystal.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PCG9": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/PCG9.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-offense-and-defense-of-the-furthest-ends.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "PCG10": {
+   "url": null,
+   "tried": [],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "ja-neo2": {
+   "url": "https://den-media.pokellector.com/logos/Crossing-the-Ruins.logo.331.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "ja-neo4": {
+   "url": "https://den-media.pokellector.com/logos/Darkness-and-to-Light.logo.333.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "L1b": {
+   "url": "https://den-media.pokellector.com/logos/SoulSilver-Collection.logo.248.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "ja-neo3": {
+   "url": "https://den-media.pokellector.com/logos/Awakening-Legends.logo.332.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "L1a": {
+   "url": "https://den-media.pokellector.com/logos/HeartGold-Collection.logo.247.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "L2": {
+   "url": "https://den-media.pokellector.com/logos/Reviving-Legends.logo.249.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "LL": {
+   "url": "https://den-media.pokellector.com/logos/Lost-Link.logo.251.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "L3": {
+   "url": "https://den-media.pokellector.com/logos/Clash-at-the-Summit.logo.250.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY1b": {
+   "url": "https://den-media.pokellector.com/logos/Collection-Y.logo.140.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "PMCG4": {
+   "url": "https://den-media.pokellector.com/logos/Rocket-Gang.logo.315.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY1a": {
+   "url": "https://den-media.pokellector.com/logos/Collection-X.logo.139.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "E2": {
+   "url": "https://den-media.pokellector.com/logos/The-Town-on-No-Map.logo.390.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY2": {
+   "url": "https://den-media.pokellector.com/logos/Wild-Blaze.logo.152.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY4": {
+   "url": "https://den-media.pokellector.com/logos/Phantom-Gate.logo.160.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY5a": {
+   "url": "https://den-media.pokellector.com/logos/Gaia-Volcano.logo.165.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY3": {
+   "url": "https://den-media.pokellector.com/logos/Rising-Fist.logo.157.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY8a": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/XY8a.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/blueshock.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "CP1": {
+   "url": "https://den-media.pokellector.com/logos/Team-Magma-vs-Team-Aqua-Double-Crisis.logo.168.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY6": {
+   "url": "https://den-media.pokellector.com/logos/Emerald-Break.logo.167.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY5b": {
+   "url": "https://den-media.pokellector.com/logos/Tidal-Storm.logo.164.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY7": {
+   "url": "https://den-media.pokellector.com/logos/Bandit-Ring.logo.171.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY8b": {
+   "url": "https://den-media.pokellector.com/logos/Red-Flash.logo.175.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY11b": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/XY11b.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/crueltraitor.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "XY11a": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/XY11a.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/feverburstfighter.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "XY9": {
+   "url": "https://den-media.pokellector.com/logos/Rage-of-the-Broken-Sky.logo.177.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "CP3": {
+   "url": "https://den-media.pokellector.com/logos/Pokekyun-Collection.logo.186.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "CP2": {
+   "url": "https://den-media.pokellector.com/logos/Legendary-Holo-Collection.logo.173.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "CP5": {
+   "url": "https://den-media.pokellector.com/logos/Mythical-Legendary-Dream-Holo-Collection.logo.195.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "CP4": {
+   "url": "https://den-media.pokellector.com/logos/Premium-Champion-Pack-EX-x-M-x-BREAK.logo.185.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "XY10": {
+   "url": "https://den-media.pokellector.com/logos/Awakening-of-Psychic-Kings.logo.184.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "CP6": {
+   "url": "https://den-media.pokellector.com/logos/20th-Anniversary-Collection.logo.198.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM1S": {
+   "url": "https://den-media.pokellector.com/logos/Collection-Sun.logo.201.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM1M": {
+   "url": "https://den-media.pokellector.com/logos/Collection-Moon.logo.202.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM0": {
+   "url": "https://den-media.pokellector.com/logos/Pikachu-New-Friends.logo.204.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM1+": {
+   "url": "https://den-media.pokellector.com/logos/Sun-Moon-Strengthening-Expansion.logo.200.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM2L": {
+   "url": "https://den-media.pokellector.com/logos/Alola-Moonlight.logo.210.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM2K": {
+   "url": "https://den-media.pokellector.com/logos/Islands-Awaiting-You.logo.211.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "sm2+": {
+   "url": "https://den-media.pokellector.com/logos/Strengthening-Expansion-Pack-Beyond-A-New-Challenge.logo.212.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM3H": {
+   "url": "https://den-media.pokellector.com/logos/Seen-the-Rainbow-Battle.logo.219.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM3N": {
+   "url": "https://den-media.pokellector.com/logos/Light-Consuming-Darkness.logo.218.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM3+": {
+   "url": "https://den-media.pokellector.com/logos/Strengthening-Expansion-Pack-Shining-Legends.logo.224.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM4S": {
+   "url": "https://den-media.pokellector.com/logos/The-Awoken-Hero.logo.226.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM4A": {
+   "url": "https://den-media.pokellector.com/logos/The-Transdimensional-Beast.logo.227.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM4+": {
+   "url": "https://den-media.pokellector.com/logos/GX-Battle-Boost.logo.228.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM5M": {
+   "url": "https://den-media.pokellector.com/logos/Ultra-Moon.logo.233.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM5S": {
+   "url": "https://den-media.pokellector.com/logos/Ultra-Sun.logo.232.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM5+": {
+   "url": "https://den-media.pokellector.com/logos/Ultra-Force.logo.238.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM6": {
+   "url": "https://den-media.pokellector.com/logos/Forbidden-Light.logo.235.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM6b": {
+   "url": "https://den-media.pokellector.com/logos/Champion-Road.logo.237.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM6a": {
+   "url": "https://den-media.pokellector.com/logos/Dragon-Storm.logo.236.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM7b": {
+   "url": "https://den-media.pokellector.com/logos/Fairy-Rise.logo.240.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM7a": {
+   "url": "https://den-media.pokellector.com/logos/Thunderclap-Spark.logo.243.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM7": {
+   "url": "https://den-media.pokellector.com/logos/Charisma-of-the-Cracked-Sky.logo.242.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM8a": {
+   "url": "https://den-media.pokellector.com/logos/Dark-Order.logo.245.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM8b": {
+   "url": "https://den-media.pokellector.com/logos/Ultra-Shiny-GX.logo.241.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM9": {
+   "url": "https://den-media.pokellector.com/logos/Tag-Bolt.logo.260.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM9b": {
+   "url": "https://den-media.pokellector.com/logos/Full-Metal-Wall.logo.263.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM10": {
+   "url": "https://den-media.pokellector.com/logos/Double-Blaze.logo.266.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM8": {
+   "url": "https://den-media.pokellector.com/logos/Explosive-Impact.logo.258.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM10a": {
+   "url": "https://den-media.pokellector.com/logos/GG-End.logo.267.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM10b": {
+   "url": "https://den-media.pokellector.com/logos/Sky-Legends.logo.268.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM9a": {
+   "url": "https://den-media.pokellector.com/logos/Night-Unison.logo.262.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SMP2": {
+   "url": "https://den-media.pokellector.com/logos/Detective-Pikachu.logo.271.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM12a": {
+   "url": "https://den-media.pokellector.com/logos/Tag-Team-GX-All-Stars.logo.288.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM11": {
+   "url": "https://den-media.pokellector.com/logos/Miracle-Twins.logo.277.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM11a": {
+   "url": "https://den-media.pokellector.com/logos/Remix-Bout.logo.272.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM12": {
+   "url": "https://den-media.pokellector.com/logos/Alter-Genesis.logo.281.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM11b": {
+   "url": "https://den-media.pokellector.com/logos/Dream-League.logo.278.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S1W": {
+   "url": "https://den-media.pokellector.com/logos/Sword.logo.283.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S1H": {
+   "url": "https://den-media.pokellector.com/logos/Shield.logo.284.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S3": {
+   "url": "https://den-media.pokellector.com/logos/Infinity-Zone.logo.293.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S2": {
+   "url": "https://den-media.pokellector.com/logos/Rebellion-Crash.logo.291.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S1a": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/S1a.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/vmaxrising.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "S3a": {
+   "url": "https://den-media.pokellector.com/logos/Legendary-Pulse.logo.294.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SVLN": {
+   "url": null,
+   "tried": [],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "SV6a": {
+   "url": "https://den-media.pokellector.com/logos/Night-Wanderer.logo.398.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV5a": {
+   "url": "https://den-media.pokellector.com/logos/Crimson-Haze.logo.391.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV7a": {
+   "url": "https://den-media.pokellector.com/logos/Paradise-Dragona.logo.403.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV4a": {
+   "url": "https://den-media.pokellector.com/logos/Shiny-Treasure-ex.logo.375.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV2a": {
+   "url": "https://den-media.pokellector.com/logos/Pokemon-151.logo.371.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV4K": {
+   "url": "https://den-media.pokellector.com/logos/Ancient-Roar.logo.381.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV6": {
+   "url": "https://den-media.pokellector.com/logos/Mask-of-Change.logo.393.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV2D": {
+   "url": "https://den-media.pokellector.com/logos/Clay-Burst.logo.370.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV10": {
+   "url": "https://den-media.pokellector.com/logos/Glory-of-Team-Rocket.logo.413.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV3": {
+   "url": "https://den-media.pokellector.com/logos/Ruler-of-the-Black-Flame.logo.368.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SVLS": {
+   "url": null,
+   "tried": [],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "SV-P": {
+   "url": "https://den-media.pokellector.com/logos/Scarlet-Violet-Promos.logo.360.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV11B": {
+   "url": "https://den-media.pokellector.com/logos/Black-Bolt.logo.414.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV8": {
+   "url": "https://den-media.pokellector.com/logos/Super-Electric-Breaker.logo.405.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV1a": {
+   "url": "https://den-media.pokellector.com/logos/Triple-Beat.logo.366.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV3a": {
+   "url": "https://den-media.pokellector.com/logos/Raging-Surf.logo.376.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SVK": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/SVK.png",
+   "source": "mirror",
+   "from": "https://den-media.pokellector.com/logos/Stella-Miracle.logo.401.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "SV8a": {
+   "url": "https://den-media.pokellector.com/logos/Terastal-Festival-ex.logo.406.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV5K": {
+   "url": "https://den-media.pokellector.com/logos/Wild-Force.logo.386.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV9": {
+   "url": "https://den-media.pokellector.com/logos/Battle-Partners.logo.408.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV9a": {
+   "url": "https://den-media.pokellector.com/logos/Hot-Air-Arena.logo.411.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV4M": {
+   "url": "https://den-media.pokellector.com/logos/Future-Flash.logo.382.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV2P": {
+   "url": "https://den-media.pokellector.com/logos/Snow-Hazard.logo.369.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV1S": {
+   "url": "https://den-media.pokellector.com/logos/Scarlet-ex.logo.361.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV1V": {
+   "url": "https://den-media.pokellector.com/logos/Violet-ex.logo.362.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV7": {
+   "url": "https://den-media.pokellector.com/logos/Stella-Miracle.logo.401.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV11W": {
+   "url": "https://den-media.pokellector.com/logos/White-Flare.logo.415.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SV5M": {
+   "url": "https://den-media.pokellector.com/logos/Cyber-Judge.logo.387.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S9": {
+   "url": "https://den-media.pokellector.com/logos/Star-Birth.logo.336.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S12": {
+   "url": "https://den-media.pokellector.com/logos/Paradigm-Trigger.logo.351.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S7D": {
+   "url": "https://den-media.pokellector.com/logos/Perfect-Skyscraper.logo.318.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S10D": {
+   "url": "https://den-media.pokellector.com/logos/Time-Gazer.logo.341.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S8a": {
+   "url": "https://den-media.pokellector.com/logos/25th-Anniversary-Collection.logo.327.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S5R": {
+   "url": "https://den-media.pokellector.com/logos/Rapid-Strike-Master.logo.307.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S5I": {
+   "url": "https://den-media.pokellector.com/logos/Single-Strike-Master.logo.306.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S5a": {
+   "url": "https://den-media.pokellector.com/logos/Matchless-Fighter.logo.308.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S7R": {
+   "url": "https://den-media.pokellector.com/logos/Blue-Sky-Stream.logo.319.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S8b": {
+   "url": "https://den-media.pokellector.com/logos/VMAX-Climax.logo.338.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S11": {
+   "url": "https://den-media.pokellector.com/logos/Lost-Abyss.logo.344.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S8": {
+   "url": "https://den-media.pokellector.com/logos/Fusion-ARTS.logo.326.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S6K": {
+   "url": "https://den-media.pokellector.com/logos/Jet-Black-Poltergeist.logo.310.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S11a": {
+   "url": "https://den-media.pokellector.com/logos/Incandescent-Arcana.logo.352.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S6H": {
+   "url": "https://den-media.pokellector.com/logos/Silver-Lance.logo.309.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S6a": {
+   "url": "https://den-media.pokellector.com/logos/Eevee-Heroes.logo.322.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S10a": {
+   "url": "https://den-media.pokellector.com/logos/Dark-Phantasma.logo.343.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S10P": {
+   "url": "https://den-media.pokellector.com/logos/Space-Juggler.logo.342.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S2a": {
+   "url": "https://den-media.pokellector.com/logos/Explosive-Flame-Walker.logo.295.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM5p": {
+   "url": "https://den-media.pokellector.com/logos/Ultra-Force.logo.238.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM1p": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/SM1p.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/sunmoonstrengtheningpack.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "S12a": {
+   "url": "https://den-media.pokellector.com/logos/VSTAR-Universe.logo.357.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM3p": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/SM3p.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/shininglegend.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "SM2p": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/SM2p.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/beyondanewchallenge.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "MC": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/MC.png",
+   "source": "mirror",
+   "from": "https://www.pokemon-card.com/ex/mc/assets/images/top/kv/logo_pc.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "S4": {
+   "url": "https://den-media.pokellector.com/logos/Electrifying-Tackle.logo.297.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "SM4p": {
+   "url": "https://den-media.pokellector.com/logos/GX-Battle-Boost.logo.228.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S4a": {
+   "url": "https://den-media.pokellector.com/logos/Shiny-Star-V.logo.301.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S9a": {
+   "url": "https://den-media.pokellector.com/logos/Battle-Region.logo.339.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "S10b": {
+   "url": "https://den-media.pokellector.com/logos/Pokmon-GO.logo.347.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M5": {
+   "url": "https://den-media.pokellector.com/logos/Abyss-Eye.logo.433.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M2a": {
+   "url": "https://den-media.pokellector.com/logos/MEGA-Dream-ex.logo.427.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M6a": {
+   "url": "https://den-media.pokellector.com/logos/30th-Celebration-Japanese.logo.435.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M6": {
+   "url": "https://den-media.pokellector.com/logos/Storm-Emeralda.logo.437.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "MF": {
+   "url": "https://den-media.pokellector.com/logos/30th-Celebration-Japanese.logo.435.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M2": {
+   "url": "https://den-media.pokellector.com/logos/Inferno-X.logo.425.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M1S": {
+   "url": "https://den-media.pokellector.com/logos/Mega-Symphonia.logo.417.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M4": {
+   "url": "https://den-media.pokellector.com/logos/Ninja-Spinner.logo.430.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M1L": {
+   "url": "https://den-media.pokellector.com/logos/Mega-Brave.logo.416.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M3": {
+   "url": "https://den-media.pokellector.com/logos/Munikis-Zero.logo.428.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "M-P": {
+   "url": "https://den-media.pokellector.com/logos/Mega-Series-Promos.logo.419.png",
+   "source": "pokellector",
+   "at": "2026-10-24T13:06:14.379Z"
+  },
+  "jumbo": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/jumbo/logo.png",
+    "https://images.scrydex.com/pokemon/jumbo-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "sp": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/sp/logo.png",
+    "https://images.scrydex.com/pokemon/sp-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "miscp": {
+   "url": "https://images.scrydex.com/pokemon/miscp-logo/logo",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T15:19:58.519Z"
+  },
+  "wp": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/wp/logo.png",
+    "https://images.scrydex.com/pokemon/wp-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "exu": {
+   "url": "https://den-media.pokellector.com/logos/EX-Unseen-Forces-Unown-Collection.logo.161.png",
+   "source": "pokellector",
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-hs-r": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-hs-r/logo.png",
+    "https://images.scrydex.com/pokemon/tk-hs-r-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-hs-g": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-hs-g/logo.png",
+    "https://images.scrydex.com/pokemon/tk-hs-g-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-dp-m": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-dp-m/logo.png",
+    "https://images.scrydex.com/pokemon/tk-dp-m-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-dp-l": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-dp-l/logo.png",
+    "https://images.scrydex.com/pokemon/tk-dp-l-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-bw-e": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-bw-e/logo.png",
+    "https://images.scrydex.com/pokemon/tk-bw-e-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "xya": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/xya/logo.png",
+    "https://images.scrydex.com/pokemon/xya-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-bw-z": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-bw-z/logo.png",
+    "https://images.scrydex.com/pokemon/tk-bw-z-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-xy-n": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-xy-n/logo.png",
+    "https://images.scrydex.com/pokemon/tk-xy-n-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-xy-sy": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-xy-sy/logo.png",
+    "https://images.scrydex.com/pokemon/tk-xy-sy-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-xy-b": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-xy-b/logo.png",
+    "https://images.scrydex.com/pokemon/tk-xy-b-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-xy-w": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-xy-w/logo.png",
+    "https://images.scrydex.com/pokemon/tk-xy-w-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-xy-latio": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-xy-latio/logo.png",
+    "https://images.scrydex.com/pokemon/tk-xy-latio-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-xy-p": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-xy-p/logo.png",
+    "https://images.scrydex.com/pokemon/tk-xy-p-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-xy-latia": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-xy-latia/logo.png",
+    "https://images.scrydex.com/pokemon/tk-xy-latia-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-sm-r": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-sm-r/logo.png",
+    "https://images.scrydex.com/pokemon/tk-sm-r-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-xy-su": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-xy-su/logo.png",
+    "https://images.scrydex.com/pokemon/tk-xy-su-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "tk-sm-l": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/tk-sm-l/logo.png",
+    "https://images.scrydex.com/pokemon/tk-sm-l-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "2023sv": {
+   "url": "https://images.scrydex.com/pokemon/mcd23-logo/logo",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T15:19:58.519Z"
+  },
+  "mfb": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/mfb/logo.png",
+    "https://images.scrydex.com/pokemon/mfb-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "30th-c": {
+   "url": "https://images.scrydex.com/pokemon/me55c-logo/logo",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T15:19:58.519Z"
+  },
+  "2024sv": {
+   "url": "https://images.scrydex.com/pokemon/mcd24-logo/logo",
+   "source": "pokemontcg.io",
+   "at": "2026-10-24T15:19:58.519Z"
+  },
+  "ex5.5": {
+   "url": null,
+   "tried": [
+    "https://images.pokemontcg.io/ex5.5/logo.png",
+    "https://images.scrydex.com/pokemon/ex5.5-logo/logo",
+    "https://images.pokemontcg.io/ex55/logo.png",
+    "https://images.scrydex.com/pokemon/ex55-logo/logo",
+    "https://images.pokemontcg.io/ex5pt5/logo.png",
+    "https://images.scrydex.com/pokemon/ex5pt5-logo/logo"
+   ],
+   "at": "2026-11-23T18:52:19.746Z"
+  },
+  "BW1b": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW1b.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-white-collection.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "BW1a": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW1a.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-black-collection.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "BW3a": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW3a.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-psycho-drive.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "BW5a": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW5a.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-dragon-blast.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "BW5b": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW5b.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-dragon-blade.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "BW6b": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW6b.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-cold-flare.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "BW6a": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW6a.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-freeze-bolt.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "BW8a": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW8a.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-spiral-force.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "BW4": {
+   "url": "https://den-media.pokellector.com/logos/Dark-Rush.logo.20.png",
+   "source": "pokellector",
+   "at": "2026-11-09T14:14:15.185Z"
+  },
+  "BW2": {
+   "url": "https://den-media.pokellector.com/logos/Red-Collection.logo.17.png",
+   "source": "pokellector",
+   "at": "2026-11-09T14:14:15.185Z"
+  },
+  "DS": {
+   "url": "https://den-media.pokellector.com/logos/Dragon-Selection.logo.16.png",
+   "source": "pokellector",
+   "at": "2026-11-09T14:14:15.185Z"
+  },
+  "WCS23": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-09T21:34:30.631Z"
+  },
+  "BW7": {
+   "url": "https://den-media.pokellector.com/logos/Plasma-Gale.logo.12.png",
+   "source": "pokellector",
+   "at": "2026-11-09T14:14:15.185Z"
+  },
+  "SC": {
+   "url": "https://den-media.pokellector.com/logos/Shiny-Collection.logo.32.png",
+   "source": "pokellector",
+   "at": "2026-11-09T14:14:15.185Z"
+  },
+  "EBB": {
+   "url": "https://den-media.pokellector.com/logos/EX-Battle-Boost.logo.129.png",
+   "source": "pokellector",
+   "at": "2026-11-09T14:14:15.185Z"
+  },
+  "BW9": {
+   "url": "https://den-media.pokellector.com/logos/Megalo-Cannon.logo.29.png",
+   "source": "pokellector",
+   "at": "2026-11-09T14:14:15.185Z"
+  },
+  "me06": {
+   "url": "https://den-media.pokellector.com/logos/Delta-Reign.logo.438.png",
+   "source": "pokellector",
+   "at": "2026-11-09T14:14:15.185Z"
+  },
+  "BW3b": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW3b.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-hail-blizzard.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "BW8b": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/BW8b.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-thunder-knuckle.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "MBG": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-03T08:04:59.124Z"
+  },
+  "tcgp24168": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24169": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24160": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24161": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24143": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24142": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24180": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp24180.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/vs.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp24167": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24157": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24156": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24150": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24140": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24155": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24131": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24132": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24133": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24125": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24126": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24149": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24122": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24123": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24120": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24121": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24118": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24138": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24612": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24115": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24116": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24503": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24113": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24134": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24127": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24130": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24107": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24108": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24109": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24110": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24111": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24112": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24104": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24105": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24106": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24835": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24154": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24102": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24100": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24159": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24158": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24148": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24086": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24087": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24088": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24095": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24094": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24093": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24096": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24098": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24082": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24083": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24091": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24092": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24147": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24137": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24152": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24045": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24046": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24027": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24145": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24136": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24042": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24043": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24044": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "Pt1": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/Pt1.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-galactic-s-conquest.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp24035": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24036": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24037": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24038": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24033": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24032": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24031": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24030": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "Pt2": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/Pt2.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-bonds-to-the-end-of-time.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "Pt3": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/Pt3.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-beat-of-the-frontier.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp24004": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24005": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24006": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24054": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp24054.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/arceuslvxgrassandfire.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp24055": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp24055.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/arceuslvxlightningandpsychic.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "Pt4": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/Pt4.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-advent-of-arceus.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp24151": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24144": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24023": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24056": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24057": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24058": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24059": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24028": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24029": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23933": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24903": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24342": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23952": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23951": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23950": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23934": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23935": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23936": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23944": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24900": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23942": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23942.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/garchompdeck.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23943": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23943.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/hydreigondeck.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp24863": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23941": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23940": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23945": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23945.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/teamplasmapowerdeck.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23946": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23947": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23939": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23949": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23938": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23955": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23955.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/mewtwovsgenesect-genesect.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23937": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23937.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/mewtwovsgenesect-mewtwo.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23908": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23983": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23980": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23971": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23958": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23958.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/megabattledeckmcharizardex.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23959": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23960": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23961": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23961.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/megabattledeckmrayquazaex.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23962": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23985": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23986": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23987": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23987.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/breakevolutionpacknoivernbreak.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23988": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23988.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/breakevolutionpackraichubreak.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23965": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23965.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/breakcombodeckgolduckbreakpalkiaex.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23963": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23968": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23968.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/perfectbattledeck60zygardeex.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23969": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23969.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/perfectbattledeck60megaaudinoex.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23881": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23879": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23878": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23877": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23882": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/tcgp23882.png",
+   "source": "mirror",
+   "from": "https://www.serebii.net/card/logo/startersettapubulugx.png",
+   "at": "2026-12-11T23:51:53.694Z"
+  },
+  "tcgp23887": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23883": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23884": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23885": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23886": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23888": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23875": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23873": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23872": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23871": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23870": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23868": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24514": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23876": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23857": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23858": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23860": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23861": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23862": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23863": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23856": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23853": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23852": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23843": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23844": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23842": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23864": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23829": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23841": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23826": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23827": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23865": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23840": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23847": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23839": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23838": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23859": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23837": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23866": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23836": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23835": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23832": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23833": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23831": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23830": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23809": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23808": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23807": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23806": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23817": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23818": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23819": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23805": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23804": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23803": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23801": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23799": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23800": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23812": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23810": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23811": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23822": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23795": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23796": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp23779": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24324": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24174": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24231": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24230": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24972": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24423": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24445": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24607": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24793": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24794": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24792": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "tcgp24945": {
+   "url": null,
+   "tried": [],
+   "at": "2026-12-10T11:03:13.813Z"
+  },
+  "M7": {
+   "url": "https://zyzythepizi.github.io/pokemon-price-data/catalog/set-logos/M7.png",
+   "source": "mirror",
+   "from": "https://billsarchive.com/assets/logos/japanese/jp-aura-seeker.webp",
+   "at": "2026-12-11T23:51:53.694Z"
+  }
+ }
+}
