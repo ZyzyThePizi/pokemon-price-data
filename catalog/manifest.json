@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-18T13:13:06.149Z",
+  "generatedAt": "2026-12-19T12:40:02.583Z",
   "version": 1,
   "files": {
     "pokellector_en": {
       "file": "pokellector_en.json",
       "sets": 191,
       "cards": 21248,
-      "updatedAt": "2026-12-18T13:13:06.149Z"
+      "updatedAt": "2026-12-19T12:40:02.583Z"
     },
     "pokellector_jp": {
       "file": "pokellector_jp.json",
-      "sets": 204,
-      "cards": 18261,
-      "updatedAt": "2026-12-18T13:13:06.149Z"
+      "sets": 205,
+      "cards": 18375,
+      "updatedAt": "2026-12-19T12:40:02.583Z"
     },
     "pokedex": {
       "file": "pokedex.json",

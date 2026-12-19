@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "count": 47018,
  "base": 38404,
  "added": {
@@ -26,9 +26,7 @@
    "ja": 108
   }
  },
- "today": {
-  "ja:PCG10": 108
- },
+ "today": {},
  "noPictureYet": 3,
  "noPictureSets": {
   "en:ex14": 1,
