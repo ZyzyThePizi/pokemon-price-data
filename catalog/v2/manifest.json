@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-25T14:19:31.421Z",
+  "source": "TCGdex (tcgdex.dev, MIT)",
+  "imageBase": "https://assets.tcgdex.net/",
+  "files": {
+    "cards-en": {
+      "file": "cards-en.json",
+      "cards": 21556,
+      "withCardmarketId": 19842,
+      "cardmarketMatched": 6911,
+      "sha1": "fb3440b6c923694de8d7abdd846f91ff133b8fc1"
+    },
+    "cards-ja": {
+      "file": "cards-ja.json",
+      "cards": 26799,
+      "withCardmarketId": 21600,
+      "cardmarketMatched": 11495,
+      "sha1": "d1006f1017f8b2e95def9176dd1c8741a03cd7bc"
+    },
+    "sets": {
+      "file": "sets.json",
+      "sets": 622,
+      "sha1": "996854ea83a7647e13cb94ec5d8b2bdf7edd1888"
+    },
+    "sets-zht": {
+      "file": "sets-zht.json",
+      "sets": 135,
+      "sha1": "61b5d868a0d616d6e894bc457547847381d42380"
+    },
+    "cards-zht": {
+      "file": "cards-zht.json",
+      "cards": 15646,
+      "sha1": "ac25b8179648e3b5e67d04c6424228e986f0a02f"
+    },
+    "moved-zht": {
+      "file": "moved-zht.json",
+      "sha1": "769dc887b355923b70a7766e8358b5b8587a4d34"
+    },
+    "sets-zhs": {
+      "file": "sets-zhs.json",
+      "sets": 141,
+      "sha1": "96364213c716988893efaeeb8ec597294b9e8172"
+    },
+    "cards-zhs": {
+      "file": "cards-zhs.json",
+      "cards": 13485,
+      "sha1": "4d6106ae0f2ad55c9255015923c492178dc67c3a"
+    }
+  }
+}
