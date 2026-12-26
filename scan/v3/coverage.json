@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "count": 47321,
  "base": 38404,
  "added": {
@@ -33,21 +33,7 @@
    "ja": 21
   }
  },
- "today": {
-  "en:miscp": 1,
-  "en:ex5.5": 5,
-  "en:tk-hs-g": 2,
-  "en:xya": 6,
-  "en:tk-xy-w": 29,
-  "en:tk-xy-b": 29,
-  "en:dc1": 1,
-  "en:tk-xy-latia": 26,
-  "en:tk-xy-latio": 27,
-  "en:tk-sm-l": 14,
-  "en:tk-sm-r": 25,
-  "ja:PMCG1": 1,
-  "ja:PCG9": 20
- },
+ "today": {},
  "noPictureYet": 2,
  "noPictureSets": {
   "en:ex14": 1,
