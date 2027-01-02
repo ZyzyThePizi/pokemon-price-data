@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2027-01-01T15:16:33.888Z",
+  "version": 1,
+  "files": {
+    "pokellector_en": {
+      "file": "pokellector_en.json",
+      "sets": 191,
+      "cards": 21248,
+      "updatedAt": "2027-01-01T15:16:33.888Z"
+    },
+    "pokellector_jp": {
+      "file": "pokellector_jp.json",
+      "sets": 205,
+      "cards": 18383,
+      "updatedAt": "2027-01-01T15:16:33.888Z"
+    },
+    "pokedex": {
+      "file": "pokedex.json",
+      "species": 1336,
+      "updatedAt": "2026-09-28T21:13:04.710Z"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "source": "CardCorpus (cardcorpus.com, CC BY 4.0)",
+  "files": {
+    "en": {
+      "file": "text-en.json",
+      "cards": 21147,
+      "of": 21556,
+      "sha1": "297a9f991f2766c8e979e5b8e78fd97b282b67e2"
+    },
+    "ja": {
+      "file": "text-ja.json",
+      "cards": 24639,
+      "of": 26824,
+      "sha1": "eef0fce0beef67f0feeea796c332964a7ae60399"
+    },
+    "zhs": {
+      "file": "text-zhs.json",
+      "cards": 13133,
+      "of": 13490,
+      "sha1": "666de1bceaa63a6a95dcca1c2bfa68dd562da4d8"
+    },
+    "zht": {
+      "file": "text-zht.json",
+      "cards": 15312,
+      "of": 15681,
+      "sha1": "341552fb220cbb64ba3e369cfbb144af1eeaf57f"
+    }
+  },
+  "generatedAt": "2027-01-01T15:23:59.687Z"
+}

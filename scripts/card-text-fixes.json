@@ -1,0 +1,148 @@
+{
+ "about": "Card text the source has wrong, checked by eye on the printed card. withhold: these fields of set numbers from..to go. rows: fields replaced by the printed text (cost letters as in lib/card-text.mjs).",
+ "withhold": [
+  {
+   "set": "zht-S6H",
+   "from": 1,
+   "to": 43,
+   "fields": [
+    "attacks",
+    "abilities",
+    "effect",
+    "rules"
+   ],
+   "why": "upstream and the official pages carry other cards attacks and Trainer text; flavour, weakness, retreat match the print"
+  }
+ ],
+ "rows": {
+  "zht": {
+   "zht-AS6D-045": {
+    "attacks": [
+     [
+      "衝撞",
+      "CC",
+      "20",
+      null
+     ],
+     [
+      "飛濺",
+      "WCC",
+      "40",
+      null
+     ]
+    ],
+    "abilities": null,
+    "weaknesses": [
+     [
+      "G",
+      "×2"
+     ]
+    ],
+    "resistances": null,
+    "retreat": 1
+   },
+   "zht-AS6D-092": {
+    "attacks": [
+     [
+      "劈開",
+      "DC",
+      "30",
+      null
+     ]
+    ],
+    "abilities": null,
+    "weaknesses": [
+     [
+      "F",
+      "×2"
+     ]
+    ],
+    "resistances": [
+     [
+      "P",
+      "-20"
+     ]
+    ],
+    "retreat": 1
+   },
+   "zht-AS6D-139": {
+    "attacks": [
+     [
+      "空氣斬",
+      "CC",
+      "50",
+      "將這隻寶可夢身上所附加的1個能量丟到棄牌區。"
+     ]
+    ],
+    "abilities": null,
+    "weaknesses": [
+     [
+      "F",
+      "×2"
+     ]
+    ],
+    "resistances": null,
+    "retreat": 2
+   },
+   "zht-S6H-001": {
+    "attacks": [
+     [
+      "擊倒",
+      "GCC",
+      "60",
+      null
+     ]
+    ]
+   },
+   "zht-S6H-002": {
+    "abilities": [
+     [
+      "特性",
+      "堅韌提升",
+      "只要這隻寶可夢在場上，自己的場上的所有「一擊」寶可夢(「暴雪王」除外)的最大HP各增加「50」。無論有多少隻擁有這個特性的寶可夢，這個效果也不會重複。"
+     ]
+    ],
+    "attacks": [
+     [
+      "百萬噸重拳",
+      "GCC",
+      "90",
+      null
+     ]
+    ]
+   },
+   "zht-S6H-013": {
+    "attacks": [
+     [
+      "烈焰",
+      "C",
+      "30",
+      null
+     ],
+     [
+      "破壞之爪",
+      "RC",
+      "70",
+      "選擇1個對手的戰鬥寶可夢身上附加的能量，將其丟棄。"
+     ]
+    ]
+   },
+   "zht-S6H-040": {
+    "attacks": [
+     [
+      "佯攻",
+      "P",
+      "60",
+      "這個招式的傷害不計算抵抗力。"
+     ],
+     [
+      "力之利刃",
+      "CC",
+      "60×",
+      "造成對手的場上的「寶可夢V」的數量×60點傷害。"
+     ]
+    ]
+   }
+  }
+ }
+}
