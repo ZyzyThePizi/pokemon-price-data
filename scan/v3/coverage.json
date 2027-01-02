@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "count": 47415,
  "base": 38404,
  "added": {
@@ -40,10 +40,7 @@
    "ja": 83
   }
  },
- "today": {
-  "ja:BW8a": 58,
-  "ja:SC": 25
- },
+ "today": {},
  "noPictureYet": 0,
  "noPictureSets": {},
  "parity": 0.99923
